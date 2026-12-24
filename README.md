@@ -60,6 +60,7 @@ Building the list before anybody writes to it.
 Sending at volume without the inbox itself becoming the problem.
 
 - **[Amplemarket](https://www.amplemarket.com/)** — Handles list, sequence, and deliverability as one system rather than three tools. `Paid` `Web`
+- **[Autotouch AI](https://www.autotouch.ai/)** — Combines account research tables, email and LinkedIn sequences with human review before messages go out, a 6-line parallel dialer, 2-way HubSpot and Attio sync, and an MCP server. `Paid` `Web` `API`
 - **[Instantly](https://instantly.ai/)** — Warms and rotates inboxes, which is the part most cold-email programmes get wrong first. `Paid` `Web`
 - **[Lemlist](https://www.lemlist.com/)** — Mixes email with calls and social steps in the same sequence. `Paid` `Web`
 - **[Outreach](https://www.outreach.ai/)** — Built for a team with a defined process rather than for one person experimenting. `Paid` `Web` `API`
