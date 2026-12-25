@@ -62,6 +62,7 @@ Sending at volume without the inbox itself becoming the problem.
 - **[Amplemarket](https://www.amplemarket.com/)** — Handles list, sequence, and deliverability as one system rather than three tools. `Paid` `Web`
 - **[Instantly](https://instantly.ai/)** — Warms and rotates inboxes, which is the part most cold-email programmes get wrong first. `Paid` `Web`
 - **[Lemlist](https://www.lemlist.com/)** — Mixes email with calls and social steps in the same sequence. `Paid` `Web`
+- **[LinkedCamp](https://www.linkedcamp.com/)** — Runs LinkedIn and email sequences for several client accounts, with campaigns and replies manageable from an AI assistant over MCP. `Paid` `Web` `API`
 - **[Outreach](https://www.outreach.ai/)** — Built for a team with a defined process rather than for one person experimenting. `Paid` `Web` `API`
 - **[Regie.ai](https://www.regie.ai/)** — Drafts the sequence itself from a product description and a target persona. `Paid` `Web`
 - **[Reply.io](https://reply.io/)** — Covers several channels with a lower entry price than the enterprise platforms. `Paid` `Web` `API`
